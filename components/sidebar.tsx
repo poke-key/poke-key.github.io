@@ -10,6 +10,7 @@ export function Sidebar() {
   const navItems = [
     { href: "/", label: "home" },
     { href: "/projects", label: "projects" },
+    { href: "/competitions", label: "competitions" },
     { href: "/resume", label: "resume" },
   ]
 
@@ -74,7 +75,7 @@ export function Sidebar() {
                 <Link
                   href={item.href}
                   className={`block px-3 py-2 rounded-md text-sm font-medium transition-colors ${
-                    pathname === item.href
+                    pathname === item.href || (item.href !== "/" && pathname.startsWith(`${item.href}/`))
                       ? "bg-accent text-accent-foreground"
                       : "text-muted-foreground hover:text-foreground hover:bg-accent/50"
                   }`}

@@ -104,12 +104,15 @@ export default function Home() {
         
         {/* Mobile navigation */}
         <div className="px-4 pb-4">
-          <nav className="flex space-x-4">
+          <nav className="flex flex-wrap gap-1 space-x-0">
             <a href="/" className="px-3 py-2 rounded-md text-sm font-medium bg-accent text-accent-foreground">
               home
             </a>
             <a href="/projects" className="px-3 py-2 rounded-md text-sm font-medium text-muted-foreground hover:text-foreground hover:bg-accent/50">
               projects
+            </a>
+            <a href="/competitions" className="px-3 py-2 rounded-md text-sm font-medium text-muted-foreground hover:text-foreground hover:bg-accent/50">
+              competitions
             </a>
             <a href="/resume" className="px-3 py-2 rounded-md text-sm font-medium text-muted-foreground hover:text-foreground hover:bg-accent/50">
               resume
@@ -239,158 +242,6 @@ export default function Home() {
                       </Badge>
                     ))}
                   </div>
-                </CardContent>
-              </Card>
-            </div>
-          </section>
-
-          <section>
-            <h2 className="text-2xl font-bold mb-4 text-foreground">competitions</h2>
-            <div className="space-y-4">
-              <Card>
-                <CardHeader className="p-4 pb-2">
-                  <div className="flex items-start gap-3">
-                    <Image
-                      src="/anduril-logo.png"
-                      alt="Anduril logo"
-                      width={48}
-                      height={48}
-                      className="rounded-md object-contain bg-black shrink-0"
-                    />
-                    <div>
-                      <CardTitle className="text-base">Anduril AI Grand Prix</CardTitle>
-                      <p className="text-xs text-muted-foreground mt-1">January 2026 – August 2026</p>
-                    </div>
-                  </div>
-                </CardHeader>
-                <CardContent className="px-4 pb-4 pt-2 space-y-3">
-                  <ul className="text-sm text-muted-foreground list-disc pl-4 space-y-1">
-                    <li>Co-led a team of 8 building autonomous drone software for a competitive AI challenge.</li>
-                    <li>Developed computer vision and path-planning for simulated autonomous navigation.</li>
-                    <li>Set up simulator infrastructure and testing workflows to speed up development.</li>
-                    <li>Coordinated technical plans and task distribution across the team.</li>
-                    <li>Integrated MAVLink for drone command, telemetry, and interoperability.</li>
-                  </ul>
-                  <p className="text-xs text-muted-foreground">
-                    <span className="font-medium text-foreground">team: </span>
-                    Kunal Shrivastav, Ram Rao, Samyak Kakatur, Yat Chun Wong, Trung Nguyen, Sameer Faisal, Ryan Yang,
-                    David Vayntrub
-                  </p>
-                  <div className="flex flex-wrap gap-3 text-sm">
-                    <a
-                      href="https://www.youtube.com/watch?v=fClIBrkBfA4"
-                      target="_blank"
-                      rel="noreferrer"
-                      className="text-primary hover:underline"
-                    >
-                      demo
-                    </a>
-                    <a
-                      href="https://github.com/busted-bois"
-                      target="_blank"
-                      rel="noreferrer"
-                      className="text-primary hover:underline"
-                    >
-                      github
-                    </a>
-                  </div>
-                  <div className="flex flex-wrap gap-3">
-                    <div className="relative w-full max-w-[260px] overflow-hidden rounded-md border border-border aspect-video">
-                      <iframe
-                        src="https://www.youtube.com/embed/fClIBrkBfA4"
-                        title="Anduril AI Grand Prix demo"
-                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                        allowFullScreen
-                        className="absolute inset-0 h-full w-full"
-                      />
-                    </div>
-                    <Image
-                      src="/team_pic.jpeg"
-                      alt="Anduril AI Grand Prix team"
-                      width={400}
-                      height={210}
-                      className="w-full max-w-[260px] rounded-md object-cover"
-                    />
-                  </div>
-                </CardContent>
-              </Card>
-
-              <Card>
-                <CardHeader className="p-4 pb-2">
-                  <div className="flex items-start gap-3">
-                    <Image
-                      src="/fay-paradigm-logo.png"
-                      alt="Frontiers Paradigm logo"
-                      width={48}
-                      height={48}
-                      className="rounded-md object-contain bg-black shrink-0"
-                    />
-                    <div>
-                      <CardTitle className="text-base">Frontiers Paradigm Hackathon</CardTitle>
-                      <p className="text-xs text-muted-foreground mt-1">August 2025</p>
-                    </div>
-                  </div>
-                </CardHeader>
-                <CardContent className="px-4 pb-4 pt-2 space-y-3">
-                  <p className="text-sm text-muted-foreground">
-                    Open source decentralized vehicle marketplace with smart contracts for vehicle registration &amp;
-                    data monetization, implementing HD wallet derivation in Rust for cryptographically signed condition
-                    reports and trustless automotive transactions. Vehicle-Net is interacted with on a full-stack Web3
-                    application with Next.js frontend &amp; Rust CLI, enabling vehicle owners to list GPS/diagnostic
-                    data products on-chain with streaming payments and buyers to verify authentic vehicle data through
-                    Ethereum blockchain verification.
-                  </p>
-                  <p className="text-xs text-muted-foreground">
-                    <span className="font-medium text-foreground">team: </span>
-                    Kunal Shrivastav, Samyak Kakatur, Yat Chun Wong
-                  </p>
-                  <div className="flex flex-wrap gap-3 text-sm">
-                    <a
-                      href="https://github.com/poke-key/vehicle-net"
-                      target="_blank"
-                      rel="noreferrer"
-                      className="text-primary hover:underline"
-                    >
-                      github
-                    </a>
-                    <a
-                      href="https://docs.google.com/presentation/d/1HiPIfRf1jkPTRuoiwn7gXN0eGIoMOU_uSsRnSz6m32w/edit"
-                      target="_blank"
-                      rel="noreferrer"
-                      className="text-primary hover:underline"
-                    >
-                      slides
-                    </a>
-                  </div>
-                </CardContent>
-              </Card>
-
-              <Card>
-                <CardHeader className="p-4 pb-2">
-                  <div className="flex items-start gap-3">
-                    <Image
-                      src="/lactf-logo.png"
-                      alt="LA CTF logo"
-                      width={48}
-                      height={48}
-                      className="rounded-md object-contain bg-[#0b1220] shrink-0"
-                    />
-                    <div>
-                      <CardTitle className="text-base">LA CTF 2025</CardTitle>
-                      <p className="text-xs text-muted-foreground mt-1">February 2025</p>
-                    </div>
-                  </div>
-                </CardHeader>
-                <CardContent className="px-4 pb-4 pt-2 space-y-3">
-                  <p className="text-sm text-muted-foreground">
-                    Led and mentored a team of 5+ students, solving 20+ challenges across cryptography, web
-                    exploitation, binary exploitation, reverse engineering, and forensics using Ghidra, pwntools, and
-                    Wireshark.
-                  </p>
-                  <p className="text-xs text-muted-foreground">
-                    <span className="font-medium text-foreground">team: </span>
-                    Kunal Shrivastav, Ram Rao, Samyak Kakatur, Yat Chun Wong
-                  </p>
                 </CardContent>
               </Card>
             </div>
