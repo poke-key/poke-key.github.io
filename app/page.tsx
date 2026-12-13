@@ -125,49 +125,272 @@ export default function Home() {
       
       <main className="ml-0 lg:ml-64 p-4 lg:p-8">
         <div className="max-w-4xl space-y-8 lg:space-y-12">
-          <section>
-            <h2 className="text-2xl font-bold mb-6 text-foreground">work history</h2>
-            <div className="space-y-6">
+          <section className="grid gap-6 md:grid-cols-2 md:items-start">
+            <div>
+              <h2 className="text-2xl font-bold mb-4 text-foreground">work history</h2>
+              <div className="space-y-3">
+                <Card>
+                  <CardHeader className="p-4">
+                    <div className="flex items-start gap-3">
+                      <Image
+                        src="/Seal_of_the_United_States_Department_of_the_Treasury.svg.webp"
+                        alt="U.S. Department of the Treasury Seal"
+                        width={36}
+                        height={36}
+                        className="rounded-md object-contain shrink-0"
+                      />
+                      <div>
+                        <CardTitle className="text-base">Cybersecurity Software Engineer</CardTitle>
+                        <CardDescription className="text-primary font-medium">
+                          U.S. Department of the Treasury, Treasury Common Services Center (TCSC)
+                        </CardDescription>
+                        <p className="text-xs text-muted-foreground mt-1">December 2026 – Present</p>
+                      </div>
+                    </div>
+                  </CardHeader>
+                </Card>
+
+                <Card>
+                  <CardHeader className="p-4">
+                    <div className="flex items-start gap-3">
+                      <Image
+                        src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/nubroad_logo.jpg-b45rJm0cEb4HtnQxER8i3AQvzNjXAR.jpeg"
+                        alt="Nubroad Logo"
+                        width={36}
+                        height={36}
+                        className="rounded-md shrink-0"
+                      />
+                      <div>
+                        <CardTitle className="text-base">Full Stack Software Engineer</CardTitle>
+                        <CardDescription className="text-primary font-medium">Nubroad LLC</CardDescription>
+                        <p className="text-xs text-muted-foreground mt-1">June 2024 – November 2025</p>
+                      </div>
+                    </div>
+                  </CardHeader>
+                </Card>
+
+                <Card>
+                  <CardHeader className="p-4 pb-2">
+                    <div className="flex items-start gap-3">
+                      <Image
+                        src="/ucr-logo-vertical.png"
+                        alt="UC Riverside Logo"
+                        width={36}
+                        height={36}
+                        className="rounded-md shrink-0"
+                      />
+                      <div>
+                        <CardTitle className="text-base">Grader</CardTitle>
+                        <CardDescription className="text-primary font-medium">
+                          University of California, Riverside
+                        </CardDescription>
+                        <p className="text-xs text-muted-foreground mt-1">Sep. 2024 – June 2025</p>
+                      </div>
+                    </div>
+                  </CardHeader>
+                  <CardContent className="px-4 pb-4 pt-0">
+                    <p className="text-muted-foreground text-xs">CS009B – Data Oriented Python for Programmers II</p>
+                  </CardContent>
+                </Card>
+              </div>
+            </div>
+
+            <div>
+              <h2 className="text-2xl font-bold mb-4 text-foreground">education</h2>
               <Card>
-                <CardHeader>
-                  <div className="flex items-center gap-4">
+                <CardHeader className="p-4 pb-2">
+                  <div className="flex items-start gap-3">
                     <Image
-                      src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/nubroad_logo.jpg-b45rJm0cEb4HtnQxER8i3AQvzNjXAR.jpeg"
-                      alt="Nubroad Logo"
-                      width={48}
-                      height={48}
-                      className="rounded-lg"
+                      src="/UC_Riverside_seal.svg"
+                      alt="UC Riverside Seal"
+                      width={36}
+                      height={36}
+                      className="rounded-md object-contain shrink-0"
                     />
                     <div>
-                      <CardTitle>Full Stack Software Engineer</CardTitle>
+                      <CardTitle className="text-base">University of California Riverside</CardTitle>
                       <CardDescription className="text-primary font-medium">
-                        Nubroad LLC • June 2024 – November 2025
+                        Bachelor&apos;s of Science - Computer Science
                       </CardDescription>
+                      <p className="text-xs text-muted-foreground mt-1">Sept. 2022 - June 2025</p>
                     </div>
                   </div>
                 </CardHeader>
+                <CardContent className="px-4 pb-4 pt-2">
+                  <p className="text-xs font-medium text-foreground mb-2">relevant coursework</p>
+                  <div className="flex flex-wrap gap-1.5">
+                    {[
+                      "Data Structures & Algorithms",
+                      "Discrete Structures",
+                      "x86 Assembly",
+                      "Software Construction",
+                      "Embedded Systems",
+                      "Compiler Design",
+                      "Optimization",
+                      "Computer Networks",
+                      "Artificial Intelligence",
+                      "Computer Security",
+                      "Software Engineering",
+                      "GPU Programming",
+                      "Operating Systems",
+                    ].map((course) => (
+                      <Badge key={course} variant="secondary" className="font-medium text-xs">
+                        {course}
+                      </Badge>
+                    ))}
+                  </div>
+                </CardContent>
+              </Card>
+            </div>
+          </section>
+
+          <section>
+            <h2 className="text-2xl font-bold mb-4 text-foreground">competitions</h2>
+            <div className="space-y-4">
+              <Card>
+                <CardHeader className="p-4 pb-2">
+                  <div className="flex items-start gap-3">
+                    <Image
+                      src="/anduril-logo.png"
+                      alt="Anduril logo"
+                      width={48}
+                      height={48}
+                      className="rounded-md object-contain bg-black shrink-0"
+                    />
+                    <div>
+                      <CardTitle className="text-base">Anduril AI Grand Prix</CardTitle>
+                      <p className="text-xs text-muted-foreground mt-1">January 2026 – August 2026</p>
+                    </div>
+                  </div>
+                </CardHeader>
+                <CardContent className="px-4 pb-4 pt-2 space-y-3">
+                  <ul className="text-sm text-muted-foreground list-disc pl-4 space-y-1">
+                    <li>Co-led a team of 8 building autonomous drone software for a competitive AI challenge.</li>
+                    <li>Developed computer vision and path-planning for simulated autonomous navigation.</li>
+                    <li>Set up simulator infrastructure and testing workflows to speed up development.</li>
+                    <li>Coordinated technical plans and task distribution across the team.</li>
+                    <li>Integrated MAVLink for drone command, telemetry, and interoperability.</li>
+                  </ul>
+                  <p className="text-xs text-muted-foreground">
+                    <span className="font-medium text-foreground">team: </span>
+                    Kunal Shrivastav, Ram Rao, Samyak Kakatur, Yat Chun Wong, Trung Nguyen, Sameer Faisal, Ryan Yang,
+                    David Vayntrub
+                  </p>
+                  <div className="flex flex-wrap gap-3 text-sm">
+                    <a
+                      href="https://www.youtube.com/watch?v=fClIBrkBfA4"
+                      target="_blank"
+                      rel="noreferrer"
+                      className="text-primary hover:underline"
+                    >
+                      demo
+                    </a>
+                    <a
+                      href="https://github.com/busted-bois"
+                      target="_blank"
+                      rel="noreferrer"
+                      className="text-primary hover:underline"
+                    >
+                      github
+                    </a>
+                  </div>
+                  <div className="flex flex-wrap gap-3">
+                    <div className="relative w-full max-w-[260px] overflow-hidden rounded-md border border-border aspect-video">
+                      <iframe
+                        src="https://www.youtube.com/embed/fClIBrkBfA4"
+                        title="Anduril AI Grand Prix demo"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                        allowFullScreen
+                        className="absolute inset-0 h-full w-full"
+                      />
+                    </div>
+                    <Image
+                      src="/team_pic.jpeg"
+                      alt="Anduril AI Grand Prix team"
+                      width={400}
+                      height={210}
+                      className="w-full max-w-[260px] rounded-md object-cover"
+                    />
+                  </div>
+                </CardContent>
               </Card>
 
               <Card>
-                <CardHeader>
-                  <div className="flex items-center gap-4">
+                <CardHeader className="p-4 pb-2">
+                  <div className="flex items-start gap-3">
                     <Image
-                      src="/ucr-logo-vertical.png"
-                      alt="UC Riverside Logo"
+                      src="/fay-paradigm-logo.png"
+                      alt="Frontiers Paradigm logo"
                       width={48}
                       height={48}
-                      className="rounded-lg"
+                      className="rounded-md object-contain bg-black shrink-0"
                     />
                     <div>
-                      <CardTitle>Grader</CardTitle>
-                      <CardDescription className="text-primary font-medium">
-                        University of California, Riverside • Sep. 2024 – June 2025
-                      </CardDescription>
+                      <CardTitle className="text-base">Frontiers Paradigm Hackathon</CardTitle>
+                      <p className="text-xs text-muted-foreground mt-1">August 2025</p>
                     </div>
                   </div>
                 </CardHeader>
-                <CardContent>
-                  <p className="text-muted-foreground text-sm">CS009B – Data Oriented Python for Programmers II</p>
+                <CardContent className="px-4 pb-4 pt-2 space-y-3">
+                  <p className="text-sm text-muted-foreground">
+                    Open source decentralized vehicle marketplace with smart contracts for vehicle registration &amp;
+                    data monetization, implementing HD wallet derivation in Rust for cryptographically signed condition
+                    reports and trustless automotive transactions. Vehicle-Net is interacted with on a full-stack Web3
+                    application with Next.js frontend &amp; Rust CLI, enabling vehicle owners to list GPS/diagnostic
+                    data products on-chain with streaming payments and buyers to verify authentic vehicle data through
+                    Ethereum blockchain verification.
+                  </p>
+                  <p className="text-xs text-muted-foreground">
+                    <span className="font-medium text-foreground">team: </span>
+                    Kunal Shrivastav, Samyak Kakatur, Yat Chun Wong
+                  </p>
+                  <div className="flex flex-wrap gap-3 text-sm">
+                    <a
+                      href="https://github.com/poke-key/vehicle-net"
+                      target="_blank"
+                      rel="noreferrer"
+                      className="text-primary hover:underline"
+                    >
+                      github
+                    </a>
+                    <a
+                      href="https://docs.google.com/presentation/d/1HiPIfRf1jkPTRuoiwn7gXN0eGIoMOU_uSsRnSz6m32w/edit"
+                      target="_blank"
+                      rel="noreferrer"
+                      className="text-primary hover:underline"
+                    >
+                      slides
+                    </a>
+                  </div>
+                </CardContent>
+              </Card>
+
+              <Card>
+                <CardHeader className="p-4 pb-2">
+                  <div className="flex items-start gap-3">
+                    <Image
+                      src="/lactf-logo.png"
+                      alt="LA CTF logo"
+                      width={48}
+                      height={48}
+                      className="rounded-md object-contain bg-[#0b1220] shrink-0"
+                    />
+                    <div>
+                      <CardTitle className="text-base">LA CTF 2025</CardTitle>
+                      <p className="text-xs text-muted-foreground mt-1">February 2025</p>
+                    </div>
+                  </div>
+                </CardHeader>
+                <CardContent className="px-4 pb-4 pt-2 space-y-3">
+                  <p className="text-sm text-muted-foreground">
+                    Led and mentored a team of 5+ students, solving 20+ challenges across cryptography, web
+                    exploitation, binary exploitation, reverse engineering, and forensics using Ghidra, pwntools, and
+                    Wireshark.
+                  </p>
+                  <p className="text-xs text-muted-foreground">
+                    <span className="font-medium text-foreground">team: </span>
+                    Kunal Shrivastav, Ram Rao, Samyak Kakatur, Yat Chun Wong
+                  </p>
                 </CardContent>
               </Card>
             </div>
