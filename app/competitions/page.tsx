@@ -3,6 +3,28 @@ import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card"
 import { ThemeToggle } from "@/components/theme-toggle"
 import Image from "next/image"
 
+function ResourceLink({
+  href,
+  icon,
+  label,
+}: {
+  href: string
+  icon: string
+  label: string
+}) {
+  return (
+    <a
+      href={href}
+      target="_blank"
+      rel="noreferrer"
+      className="inline-flex items-center gap-1.5 rounded-md border border-border bg-background px-2.5 py-1 text-xs font-medium text-foreground transition-colors hover:bg-accent hover:text-accent-foreground"
+    >
+      <i className={`${icon} text-[11px] text-muted-foreground`}></i>
+      {label}
+    </a>
+  )
+}
+
 export default function CompetitionsPage() {
   return (
     <div className="min-h-screen bg-background text-foreground">
@@ -43,23 +65,17 @@ export default function CompetitionsPage() {
                   Kunal Shrivastav, Ram Rao, Samyak Kakatur, Yat Chun Wong, Trung Nguyen, Sameer Faisal, Ryan Yang,
                   David Vayntrub
                 </p>
-                <div className="flex flex-wrap gap-3 text-sm">
-                  <a
+                <div className="flex flex-wrap gap-2">
+                  <ResourceLink
                     href="https://www.youtube.com/watch?v=fClIBrkBfA4"
-                    target="_blank"
-                    rel="noreferrer"
-                    className="text-primary hover:underline"
-                  >
-                    demo
-                  </a>
-                  <a
+                    icon="fab fa-youtube"
+                    label="demo"
+                  />
+                  <ResourceLink
                     href="https://github.com/busted-bois"
-                    target="_blank"
-                    rel="noreferrer"
-                    className="text-primary hover:underline"
-                  >
-                    github
-                  </a>
+                    icon="fab fa-github"
+                    label="github"
+                  />
                 </div>
                 <div className="flex flex-wrap gap-3">
                   <div className="relative w-full max-w-[260px] overflow-hidden rounded-md border border-border aspect-video">
@@ -112,23 +128,17 @@ export default function CompetitionsPage() {
                   <span className="font-medium text-foreground">team: </span>
                   Kunal Shrivastav, Samyak Kakatur, Yat Chun Wong
                 </p>
-                <div className="flex flex-wrap gap-3 text-sm">
-                  <a
+                <div className="flex flex-wrap gap-2">
+                  <ResourceLink
                     href="https://github.com/poke-key/vehicle-net"
-                    target="_blank"
-                    rel="noreferrer"
-                    className="text-primary hover:underline"
-                  >
-                    github
-                  </a>
-                  <a
+                    icon="fab fa-github"
+                    label="github"
+                  />
+                  <ResourceLink
                     href="https://docs.google.com/presentation/d/1HiPIfRf1jkPTRuoiwn7gXN0eGIoMOU_uSsRnSz6m32w/edit"
-                    target="_blank"
-                    rel="noreferrer"
-                    className="text-primary hover:underline"
-                  >
-                    slides
-                  </a>
+                    icon="fas fa-file-powerpoint"
+                    label="slides"
+                  />
                 </div>
               </CardContent>
             </Card>
