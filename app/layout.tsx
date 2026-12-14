@@ -14,6 +14,10 @@ export const metadata: Metadata = {
   title: "Kunal Shrivastav",
   description: "Full Stack Software Engineer",
   generator: "v0.app",
+  icons: {
+    icon: "/linkedin_pfp.jpg",
+    apple: "/linkedin_pfp.jpg",
+  },
 }
 
 export default function RootLayout({
