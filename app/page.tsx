@@ -90,11 +90,13 @@ export default function Home() {
                   <i className="fab fa-instagram text-sm"></i>
                 </a>
                 <a
-                  href="mailto:kunalshrivastav345@gmail.com"
-                  title="Email"
+                  href="https://x.com/poke_key123"
+                  target="_blank"
+                  title="Twitter"
+                  rel="noreferrer"
                   className="text-muted-foreground hover:text-foreground transition-colors"
                 >
-                  <i className="fas fa-envelope text-sm"></i>
+                  <i className="fab fa-twitter text-sm"></i>
                 </a>
               </div>
             </div>

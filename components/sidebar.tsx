@@ -59,11 +59,13 @@ export function Sidebar() {
               <i className="fab fa-instagram text-lg"></i>
             </a>
             <a
-              href="mailto:kunalshrivastav345@gmail.com"
-              title="Email"
+              href="https://x.com/poke_key123"
+              target="_blank"
+              title="Twitter"
+              rel="noreferrer"
               className="text-muted-foreground hover:text-foreground transition-colors"
             >
-              <i className="fas fa-envelope text-lg"></i>
+              <i className="fab fa-twitter text-lg"></i>
             </a>
           </div>
         </header>
