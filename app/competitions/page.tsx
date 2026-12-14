@@ -161,7 +161,7 @@ export default function CompetitionsPage() {
               </CardHeader>
               <CardContent className="px-4 pb-4 pt-2 space-y-3">
                 <p className="text-sm text-muted-foreground">
-                  Led and mentored a team of 5+ students, solving 20+ challenges across cryptography, web exploitation,
+                  Led and mentored a team of 4 students, solving 20+ challenges across cryptography, web exploitation,
                   binary exploitation, reverse engineering, and forensics using Ghidra, pwntools, and Wireshark.
                 </p>
                 <p className="text-xs text-muted-foreground">
