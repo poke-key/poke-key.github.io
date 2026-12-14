@@ -168,6 +168,14 @@ export default function CompetitionsPage() {
                   <span className="font-medium text-foreground">team: </span>
                   Kunal Shrivastav, Ram Rao, Samyak Kakatur, Yat Chun Wong
                 </p>
+                <div className="relative w-full max-w-[220px] overflow-hidden rounded-md aspect-[4/3]">
+                  <Image
+                    src="/lactf_team.jpeg"
+                    alt="LA CTF 2025 team"
+                    fill
+                    className="object-cover object-bottom"
+                  />
+                </div>
               </CardContent>
             </Card>
           </div>
