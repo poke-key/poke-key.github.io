@@ -168,10 +168,30 @@ export default function Home() {
                       <div>
                         <CardTitle className="text-base">Full Stack Software Engineer</CardTitle>
                         <CardDescription className="text-primary font-medium">Nubroad LLC</CardDescription>
-                        <p className="text-xs text-muted-foreground mt-1">June 2024 – November 2025</p>
+                        <p className="text-xs text-muted-foreground mt-1">June 2024 – Present</p>
                       </div>
                     </div>
                   </CardHeader>
+                  <CardContent className="px-4 pb-4 pt-0 space-y-2">
+                    <div>
+                      <p className="text-xs font-medium text-foreground">
+                        Kubelinc <span className="text-muted-foreground font-normal">· Nov. 2025 – Present</span>
+                      </p>
+                      <p className="text-muted-foreground text-xs">
+                        Cross-platform product ownership platform for iOS and Android with a tamper-evident audit ledger,
+                        automated recall matching, and AI warranty/receipt parsing on GCP, Supabase, and FastAPI.
+                      </p>
+                    </div>
+                    <div>
+                      <p className="text-xs font-medium text-foreground">
+                        SipChat <span className="text-muted-foreground font-normal">· June 2024 – Oct. 2025</span>
+                      </p>
+                      <p className="text-muted-foreground text-xs">
+                        Cross-platform Electron messaging client integrating IMAP/Gmail APIs for SMS-over-VoIP, built with
+                        React, TypeScript, and Go.
+                      </p>
+                    </div>
+                  </CardContent>
                 </Card>
 
                 <Card>
@@ -194,7 +214,11 @@ export default function Home() {
                     </div>
                   </CardHeader>
                   <CardContent className="px-4 pb-4 pt-0">
-                    <p className="text-muted-foreground text-xs">CS009B – Data Oriented Python for Programmers II</p>
+                    <p className="text-xs font-medium text-foreground">CS009B – Data Oriented Python for Programmers II</p>
+                    <p className="text-muted-foreground text-xs">
+                      Graded 8 programming assignments and 2 exams per student, providing consistent standards and
+                      detailed feedback.
+                    </p>
                   </CardContent>
                 </Card>
               </div>
