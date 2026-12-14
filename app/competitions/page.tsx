@@ -39,13 +39,15 @@ export default function CompetitionsPage() {
             <Card>
               <CardHeader className="p-4 pb-2">
                 <div className="flex items-start gap-3">
-                  <Image
-                    src="/anduril-logo.png"
-                    alt="Anduril logo"
-                    width={48}
-                    height={48}
-                    className="rounded-md object-contain bg-black shrink-0"
-                  />
+                  <a href="https://www.anduril.com/" target="_blank" rel="noreferrer" className="shrink-0 transition-opacity hover:opacity-80">
+                    <Image
+                      src="/anduril-logo.png"
+                      alt="Anduril logo"
+                      width={48}
+                      height={48}
+                      className="rounded-md object-contain bg-black shrink-0"
+                    />
+                  </a>
                   <div>
                     <CardTitle className="text-base">Anduril AI Grand Prix</CardTitle>
                     <p className="text-xs text-muted-foreground mt-1">January 2026 – August 2026</p>
@@ -102,13 +104,15 @@ export default function CompetitionsPage() {
             <Card>
               <CardHeader className="p-4 pb-2">
                 <div className="flex items-start gap-3">
-                  <Image
-                    src="/fay-paradigm-logo.png"
-                    alt="Frontiers Paradigm logo"
-                    width={48}
-                    height={48}
-                    className="rounded-md object-contain bg-black shrink-0"
-                  />
+                  <a href="https://www.paradigm.xyz/" target="_blank" rel="noreferrer" className="shrink-0 transition-opacity hover:opacity-80">
+                    <Image
+                      src="/fay-paradigm-logo.png"
+                      alt="Frontiers Paradigm logo"
+                      width={48}
+                      height={48}
+                      className="rounded-md object-contain bg-black shrink-0"
+                    />
+                  </a>
                   <div>
                     <CardTitle className="text-base">Frontiers Paradigm Hackathon</CardTitle>
                     <p className="text-xs text-muted-foreground mt-1">August 2025</p>
@@ -146,13 +150,15 @@ export default function CompetitionsPage() {
             <Card>
               <CardHeader className="p-4 pb-2">
                 <div className="flex items-start gap-3">
-                  <Image
-                    src="/lactf-logo.png"
-                    alt="LA CTF logo"
-                    width={48}
-                    height={48}
-                    className="rounded-md object-contain bg-[#0b1220] shrink-0"
-                  />
+                  <a href="https://lac.tf/" target="_blank" rel="noreferrer" className="shrink-0 transition-opacity hover:opacity-80">
+                    <Image
+                      src="/lactf-logo.png"
+                      alt="LA CTF logo"
+                      width={96}
+                      height={48}
+                      className="h-12 w-24 rounded-md object-contain bg-[#0b1220] px-1.5 shrink-0"
+                    />
+                  </a>
                   <div>
                     <CardTitle className="text-base">LA CTF 2025</CardTitle>
                     <p className="text-xs text-muted-foreground mt-1">February 2025</p>
