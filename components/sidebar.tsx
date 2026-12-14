@@ -3,18 +3,15 @@
 import Link from "next/link"
 import { usePathname } from "next/navigation"
 import Image from "next/image"
+import { MobileHeader } from "@/components/mobile-header"
+import { navItems, socialLinks, isActive } from "@/components/nav-data"
 
 export function Sidebar() {
   const pathname = usePathname()
 
-  const navItems = [
-    { href: "/", label: "home" },
-    { href: "/projects", label: "projects" },
-    { href: "/competitions", label: "competitions" },
-    { href: "/resume", label: "resume" },
-  ]
-
   return (
+    <>
+    <MobileHeader />
     <aside className="fixed left-0 top-0 z-40 h-screen w-64 bg-background border-r border-border hidden lg:block">
       <div className="flex h-full flex-col p-6">
         <header className="mb-8">
@@ -31,42 +28,18 @@ export function Sidebar() {
           <h1 className="text-xl font-bold text-foreground mb-4">kunal shrivastav</h1>
 
           <div className="flex space-x-3">
-            <a
-              href="https://www.linkedin.com/in/kunal-shrivastav/"
-              target="_blank"
-              title="LinkedIn"
-              rel="noreferrer"
-              className="text-muted-foreground hover:text-foreground transition-colors"
-            >
-              <i className="fab fa-linkedin text-lg"></i>
-            </a>
-            <a
-              href="https://github.com/poke-key"
-              target="_blank"
-              title="GitHub"
-              rel="noreferrer"
-              className="text-muted-foreground hover:text-foreground transition-colors"
-            >
-              <i className="fab fa-github text-lg"></i>
-            </a>
-            <a
-              href="https://www.instagram.com/president_50kunal.shrivastav/"
-              target="_blank"
-              title="Instagram"
-              rel="noreferrer"
-              className="text-muted-foreground hover:text-foreground transition-colors"
-            >
-              <i className="fab fa-instagram text-lg"></i>
-            </a>
-            <a
-              href="https://x.com/poke_key123"
-              target="_blank"
-              title="Twitter"
-              rel="noreferrer"
-              className="text-muted-foreground hover:text-foreground transition-colors"
-            >
-              <i className="fab fa-twitter text-lg"></i>
-            </a>
+            {socialLinks.map((link) => (
+              <a
+                key={link.href}
+                href={link.href}
+                target="_blank"
+                title={link.title}
+                rel="noreferrer"
+                className="text-muted-foreground hover:text-foreground transition-colors"
+              >
+                <i className={`${link.icon} text-lg`}></i>
+              </a>
+            ))}
           </div>
         </header>
 
@@ -77,7 +50,7 @@ export function Sidebar() {
                 <Link
                   href={item.href}
                   className={`block px-3 py-2 rounded-md text-sm font-medium transition-colors ${
-                    pathname === item.href || (item.href !== "/" && pathname.startsWith(`${item.href}/`))
+                    isActive(pathname, item.href)
                       ? "bg-accent text-accent-foreground"
                       : "text-muted-foreground hover:text-foreground hover:bg-accent/50"
                   }`}
@@ -91,5 +64,6 @@ export function Sidebar() {
 
       </div>
     </aside>
+    </>
   )
 }

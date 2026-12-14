@@ -10,7 +10,7 @@ export default function Resume() {
   return (
     <div className="min-h-screen bg-background">
       <Sidebar />
-      <div className="fixed top-4 right-4 z-50 lg:right-8">
+      <div className="hidden lg:block fixed top-4 right-8 z-50">
         <ThemeToggle />
       </div>
       <main className="ml-0 lg:ml-64 p-8">
