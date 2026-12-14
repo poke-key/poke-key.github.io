@@ -39,6 +39,13 @@ export default function ProjectsPage() {
       image: "/congress_iq.png",
       link: "https://github.com/poke-key/congressIQ",
     },
+    {
+      title: "Encrypted Network Traffic Classifier (python, tensorflow)",
+      description:
+        "Trained and cross-validated machine learning models in Jupyter Notebook on a Kaggle network traffic dataset for encrypted flow-level classification, reaching 92% cross-validation and 83% test accuracy. Deployed the top-performing model as a Streamlit app for real-time traffic prediction, identifying streaming, gaming, browsing, and other encrypted application traffic without payload inspection.",
+      image: "/2018-in-Review-The-Year-of-Transition-is-Over-linkedin-6.jpg",
+      link: "https://github.com/poke-key/ML-network-traffic-classifier-model",
+    },
   ]
 
   return (
