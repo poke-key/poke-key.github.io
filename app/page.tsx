@@ -118,39 +118,12 @@ export default function Home() {
                     </div>
                   </CardContent>
                 </Card>
-
-                <Card>
-                  <CardHeader className="p-4 pb-2">
-                    <div className="flex items-start gap-3">
-                      <Image
-                        src="/ucr-logo-vertical.png"
-                        alt="UC Riverside Logo"
-                        width={36}
-                        height={36}
-                        className="rounded-md shrink-0"
-                      />
-                      <div>
-                        <CardTitle className="text-base">Grader</CardTitle>
-                        <CardDescription className="text-primary font-medium">
-                          University of California, Riverside
-                        </CardDescription>
-                        <p className="text-xs text-muted-foreground mt-1">Sep. 2024 – June 2025</p>
-                      </div>
-                    </div>
-                  </CardHeader>
-                  <CardContent className="px-4 pb-4 pt-0">
-                    <p className="text-xs font-medium text-foreground">CS009B – Data Oriented Python for Programmers II</p>
-                    <p className="text-muted-foreground text-xs">
-                      Graded 8 programming assignments and 2 exams per student, providing consistent standards and
-                      detailed feedback.
-                    </p>
-                  </CardContent>
-                </Card>
               </div>
             </div>
 
             <div>
               <h2 className="text-2xl font-bold mb-4 text-foreground">education</h2>
+              <div className="space-y-3">
               <Card>
                 <CardHeader className="p-4 pb-2">
                   <div className="flex items-start gap-3">
@@ -195,6 +168,34 @@ export default function Home() {
                   </div>
                 </CardContent>
               </Card>
+              <Card>
+                <CardHeader className="p-4 pb-2">
+                  <div className="flex items-start gap-3">
+                    <Image
+                      src="/ucr-logo-vertical.png"
+                      alt="UC Riverside Logo"
+                      width={36}
+                      height={36}
+                      className="rounded-md shrink-0"
+                    />
+                    <div>
+                      <CardTitle className="text-base">Grader</CardTitle>
+                      <CardDescription className="text-primary font-medium">
+                        University of California, Riverside
+                      </CardDescription>
+                      <p className="text-xs text-muted-foreground mt-1">Sep. 2024 – June 2025</p>
+                    </div>
+                  </div>
+                </CardHeader>
+                <CardContent className="px-4 pb-4 pt-0">
+                  <p className="text-xs font-medium text-foreground">CS009B – Data Oriented Python for Programmers II</p>
+                  <p className="text-muted-foreground text-xs">
+                    Graded 8 programming assignments and 2 exams per student, providing consistent standards and
+                    detailed feedback.
+                  </p>
+                </CardContent>
+              </Card>
+              </div>
             </div>
           </section>
 
