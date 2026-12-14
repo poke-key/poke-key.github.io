@@ -144,6 +144,14 @@ export default function CompetitionsPage() {
                     label="slides"
                   />
                 </div>
+                <div className="relative w-full max-w-[240px] overflow-hidden rounded-md aspect-[900/762]">
+                  <Image
+                    src="/frontiers_team.jpeg"
+                    alt="Frontiers Paradigm Hackathon team"
+                    fill
+                    className="object-cover"
+                  />
+                </div>
               </CardContent>
             </Card>
 
