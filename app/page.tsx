@@ -109,7 +109,7 @@ export default function Home() {
                     </div>
                     <div>
                       <p className="text-xs font-medium text-foreground">
-                        SipChat <span className="text-muted-foreground font-normal">· June – Aug. 2024, Aug. – Oct. 2025</span>
+                        SipChat <span className="text-muted-foreground font-normal">· June – Aug. 2024 | Aug. – Oct. 2025</span>
                       </p>
                       <p className="text-muted-foreground text-xs">
                         Cross-platform Electron messaging client integrating IMAP/Gmail APIs for SMS-over-VoIP, built with
