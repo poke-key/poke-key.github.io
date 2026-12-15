@@ -5,6 +5,10 @@ import { flushSync } from "react-dom"
 import { Moon, Sun } from "lucide-react"
 import { useTheme } from "next-themes"
 
+// Lucide's moon glyph fills more of its box than the sun, so it's drawn a touch smaller to look the same size.
+const SUN_ICON = "h-4 w-4 shrink-0 text-orange-400"
+const MOON_ICON = "h-[14px] w-[14px] shrink-0 text-blue-400"
+
 export function ThemeToggle() {
   const { theme, setTheme } = useTheme()
   const [mounted, setMounted] = React.useState(false)
@@ -79,26 +83,30 @@ export function ThemeToggle() {
       }`}
       aria-label="Toggle theme"
     >
-      {/* Background icons - only show when not covered by thumb */}
-      <span className={`absolute left-2 transition-opacity duration-300 ${isDark ? 'opacity-30' : 'opacity-0'}`}>
-        <Sun className="h-4 w-4 text-orange-400" />
-      </span>
-
-      <span className={`absolute right-2 transition-opacity duration-300 ${isDark ? 'opacity-0' : 'opacity-30'}`}>
-        <Moon className="h-4 w-4 text-blue-400" />
-      </span>
-
-      {/* Moving thumb with active icon */}
+      {/* Background icons sit exactly where the thumb rests, so nothing shifts when it slides over them */}
       <span
-        className={`relative z-10 inline-flex h-8 w-8 items-center justify-center rounded-full shadow-md transform transition-transform duration-300 ${
-          isDark ? "translate-x-8 bg-gray-700" : "translate-x-1 bg-white"
+        className={`absolute left-1 inline-flex h-8 w-8 items-center justify-center transition-opacity duration-300 ${
+          isDark ? "opacity-30" : "opacity-0"
         }`}
       >
-        {isDark ? (
-          <Moon className="h-4 w-4 text-blue-400" />
-        ) : (
-          <Sun className="h-4 w-4 text-orange-400" />
-        )}
+        <Sun className={SUN_ICON} />
+      </span>
+
+      <span
+        className={`absolute right-1 inline-flex h-8 w-8 items-center justify-center transition-opacity duration-300 ${
+          isDark ? "opacity-0" : "opacity-30"
+        }`}
+      >
+        <Moon className={MOON_ICON} />
+      </span>
+
+      {/* Moving thumb with active icon (4px inset on both sides) */}
+      <span
+        className={`relative z-10 inline-flex h-8 w-8 items-center justify-center rounded-full shadow-md transform transition-transform duration-300 ${
+          isDark ? "translate-x-9 bg-gray-700" : "translate-x-1 bg-white"
+        }`}
+      >
+        {isDark ? <Moon className={MOON_ICON} /> : <Sun className={SUN_ICON} />}
       </span>
     </button>
   )
