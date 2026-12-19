@@ -14,11 +14,11 @@ export function MobileHeader() {
       <div className="flex items-center justify-between p-4">
         <div className="flex items-center gap-3">
           <Image
-            src="/linkedin_pfp.jpg"
+            src="/fed_pic_teeth.png"
             alt="Kunal Shrivastav"
             width={40}
             height={40}
-            className="rounded-full object-cover"
+            className="h-10 w-10 rounded-full object-cover"
           />
           <div>
             <h1 className="text-lg font-bold text-foreground">kunal shrivastav</h1>

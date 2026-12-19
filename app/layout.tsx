@@ -15,8 +15,8 @@ export const metadata: Metadata = {
   description: "Full Stack Software Engineer",
   generator: "v0.app",
   icons: {
-    icon: "/linkedin_pfp.jpg",
-    apple: "/linkedin_pfp.jpg",
+    icon: "/favicon.png",
+    apple: "/favicon.png",
   },
 }
 

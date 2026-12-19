@@ -17,11 +17,11 @@ export function Sidebar() {
         <header className="mb-8">
           <div className="mb-4">
             <Image
-              src="/linkedin_pfp.jpg"
+              src="/fed_pic_teeth.png"
               alt="Kunal Shrivastav"
               width={80}
               height={80}
-              className="rounded-full object-cover"
+              className="h-20 w-20 rounded-full object-cover"
             />
           </div>
 
