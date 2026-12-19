@@ -78,6 +78,12 @@ export default function Home() {
                       </div>
                     </div>
                   </CardHeader>
+                  <CardContent className="px-4 pb-4 pt-0">
+                    <p className="text-muted-foreground text-xs">
+                      Develop cybersecurity software that streamlines finding intake, improves remediation visibility,
+                      and supports secure issue tracking. Contributing to 5+ workflow and onboarding improvements.
+                    </p>
+                  </CardContent>
                 </Card>
 
                 <Card>
