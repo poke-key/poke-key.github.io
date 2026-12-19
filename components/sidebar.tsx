@@ -17,7 +17,7 @@ export function Sidebar() {
         <header className="mb-8">
           <div className="mb-4">
             <Image
-              src="/fed_pic_teeth.png"
+              src="/images/profile.png"
               alt="Kunal Shrivastav"
               width={80}
               height={80}

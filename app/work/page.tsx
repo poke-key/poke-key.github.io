@@ -19,7 +19,7 @@ export default function WorkPage() {
               <CardHeader>
                 <div className="flex items-center gap-4">
                   <Image
-                    src="/Seal_of_the_United_States_Department_of_the_Treasury.svg.webp"
+                    src="/images/treasury-seal.webp"
                     alt="U.S. Department of the Treasury Seal"
                     width={48}
                     height={48}

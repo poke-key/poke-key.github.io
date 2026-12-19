@@ -63,7 +63,7 @@ export default function Home() {
                   <CardHeader className="p-4">
                     <div className="flex items-start gap-3">
                       <Image
-                        src="/Seal_of_the_United_States_Department_of_the_Treasury.svg.webp"
+                        src="/images/treasury-seal.webp"
                         alt="U.S. Department of the Treasury Seal"
                         width={36}
                         height={36}

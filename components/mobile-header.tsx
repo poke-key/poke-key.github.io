@@ -14,7 +14,7 @@ export function MobileHeader() {
       <div className="flex items-center justify-between p-4">
         <div className="flex items-center gap-3">
           <Image
-            src="/fed_pic_teeth.png"
+            src="/images/profile.png"
             alt="Kunal Shrivastav"
             width={40}
             height={40}

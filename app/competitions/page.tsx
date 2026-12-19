@@ -91,7 +91,7 @@ export default function CompetitionsPage() {
                   </div>
                   <div className="relative w-full max-w-[360px] overflow-hidden rounded-md aspect-[1920/835]">
                     <Image
-                      src="/team_pic.jpeg"
+                      src="/images/anduril-ai-grand-prix-team.jpeg"
                       alt="Anduril AI Grand Prix team"
                       fill
                       className="object-cover object-left-bottom"
@@ -146,7 +146,7 @@ export default function CompetitionsPage() {
                 </div>
                 <div className="relative w-full max-w-[240px] overflow-hidden rounded-md aspect-[900/762]">
                   <Image
-                    src="/frontiers_team.jpeg"
+                    src="/images/frontiers-hackathon-team.jpeg"
                     alt="Frontiers Paradigm Hackathon team"
                     fill
                     className="object-cover"
@@ -184,7 +184,7 @@ export default function CompetitionsPage() {
                 </p>
                 <div className="relative w-full max-w-[220px] overflow-hidden rounded-md aspect-[4/3]">
                   <Image
-                    src="/lactf_team.jpeg"
+                    src="/images/la-ctf-2025-team.jpeg"
                     alt="LA CTF 2025 team"
                     fill
                     className="object-cover object-bottom"
