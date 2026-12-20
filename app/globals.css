@@ -143,6 +143,109 @@
   }
 }
 
+/* ---- Windows Phone 8.1 "Metro" motion ---- */
+/* Pages hinge on their left edge like a turnstile; content feathers in after them.
+   Exit animation + pointer tilt live in components/metro-motion.tsx. */
+:root {
+  --wp-ease-out: cubic-bezier(0.1, 0.9, 0.2, 1);
+  --wp-ease-in: cubic-bezier(0.7, 0, 1, 0.5);
+}
+
+/* Rotated pages and sliding tiles must never cause a sideways scrollbar */
+body {
+  overflow-x: clip;
+}
+
+@keyframes wp-turnstile-in {
+  from {
+    opacity: 0;
+    transform: perspective(2000px) rotateY(55deg);
+  }
+}
+@keyframes wp-turnstile-out {
+  to {
+    opacity: 0;
+    transform: perspective(2000px) rotateY(-35deg);
+  }
+}
+@keyframes wp-feather-in {
+  from {
+    opacity: 0;
+    transform: perspective(1200px) translateX(56px) rotateY(-28deg);
+  }
+}
+
+main {
+  transform-origin: left center;
+  animation: wp-turnstile-in 450ms var(--wp-ease-out) backwards;
+}
+main.wp-turnstile-out {
+  animation: wp-turnstile-out 170ms var(--wp-ease-in) forwards;
+}
+
+/* Headings, cards and tech-stack groups slide in one after another */
+main h2,
+main .wp-tile,
+main [data-feather] {
+  transform-origin: left center;
+  animation: wp-feather-in 550ms var(--wp-ease-out) backwards;
+  animation-delay: 60ms;
+}
+main .wp-tile:nth-child(1), main [data-feather]:nth-child(1) { animation-delay: 120ms; }
+main .wp-tile:nth-child(2), main [data-feather]:nth-child(2) { animation-delay: 170ms; }
+main .wp-tile:nth-child(3), main [data-feather]:nth-child(3) { animation-delay: 220ms; }
+main .wp-tile:nth-child(4), main [data-feather]:nth-child(4) { animation-delay: 270ms; }
+main .wp-tile:nth-child(5), main [data-feather]:nth-child(5) { animation-delay: 320ms; }
+main .wp-tile:nth-child(6), main [data-feather]:nth-child(6) { animation-delay: 370ms; }
+main .wp-tile:nth-child(n + 7), main [data-feather]:nth-child(n + 7) { animation-delay: 420ms; }
+/* Project cards are wrapped in links, so stagger by the link's position instead */
+main a:nth-child(2) > .wp-tile { animation-delay: 170ms; }
+main a:nth-child(3) > .wp-tile { animation-delay: 220ms; }
+main a:nth-child(4) > .wp-tile { animation-delay: 270ms; }
+main a:nth-child(5) > .wp-tile { animation-delay: 320ms; }
+main a:nth-child(n + 6) > .wp-tile { animation-delay: 370ms; }
+
+/* Live tiles flip on the horizontal axis, like Start screen tiles */
+.wp-live-tile {
+  position: relative;
+  perspective: 900px;
+}
+.wp-live-tile-inner {
+  position: absolute;
+  inset: 0;
+  transform-style: preserve-3d;
+  transition: transform 700ms var(--wp-ease-out);
+}
+.wp-live-tile[data-flipped="true"] .wp-live-tile-inner {
+  transform: rotateX(-180deg);
+}
+.wp-live-tile-face {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  backface-visibility: hidden;
+}
+.wp-live-tile-back {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 1rem;
+  transform: rotateX(180deg);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  main,
+  main.wp-turnstile-out,
+  main h2,
+  main .wp-tile,
+  main [data-feather] {
+    animation: none !important;
+  }
+  .wp-live-tile-inner {
+    transition: none;
+  }
+}
+
 /* ---- Theme toggle: circular reveal via the View Transitions API ---- */
 /* Disable the default cross-fade so the incoming theme is painted as a
    solid layer that the clip-path circle wipes in from the toggle button. */

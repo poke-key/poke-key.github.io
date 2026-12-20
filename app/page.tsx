@@ -208,7 +208,7 @@ export default function Home() {
           <section>
             <h2 className="text-2xl font-bold mb-6 text-foreground">tech stack</h2>
             <div className="space-y-6">
-              <div>
+              <div data-feather>
                 <h3 className="text-lg font-semibold mb-3 text-foreground">languages</h3>
                 <div className="flex flex-wrap gap-2 justify-center lg:justify-start">
                   <div className="flex flex-col items-center gap-1 p-2">
@@ -265,7 +265,7 @@ export default function Home() {
                 </div>
               </div>
 
-              <div>
+              <div data-feather>
                 <h3 className="text-lg font-semibold mb-3 text-foreground">frameworks</h3>
                 <div className="flex flex-wrap gap-2 justify-center lg:justify-start">
                   <div className="flex flex-col items-center gap-1 p-2">
@@ -326,7 +326,7 @@ export default function Home() {
                 </div>
               </div>
 
-              <div>
+              <div data-feather>
                 <h3 className="text-lg font-semibold mb-3 text-foreground">developer tools</h3>
                 <div className="flex flex-wrap gap-2 justify-center lg:justify-start">
                   <div className="flex flex-col items-center gap-1 p-2">

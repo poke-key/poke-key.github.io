@@ -47,6 +47,7 @@ export function MobileHeader() {
             <Link
               key={item.href}
               href={item.href}
+              data-tilt
               className={`px-3 py-2 rounded-md text-sm font-medium transition-colors ${
                 isActive(pathname, item.href)
                   ? "bg-accent text-accent-foreground"

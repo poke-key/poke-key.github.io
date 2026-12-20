@@ -1,7 +1,7 @@
 import { Sidebar } from "@/components/sidebar"
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
 import { ThemeToggle } from "@/components/theme-toggle"
-import Image from "next/image"
+import { LiveTile } from "@/components/live-tile"
 
 export default function ProjectsPage() {
   const projects = [
@@ -65,17 +65,10 @@ export default function ProjectsPage() {
                 href={project.link}
                 target="_blank"
                 rel="noreferrer"
-                className="group block transition-transform hover:scale-105"
+                className="block"
               >
                 <Card className="h-full overflow-hidden">
-                  <div className="aspect-video relative overflow-hidden">
-                    <Image
-                      src={project.image || "/placeholder.svg"}
-                      alt={project.title}
-                      fill
-                      className="object-cover group-hover:scale-110 transition-transform duration-300"
-                    />
-                  </div>
+                  <LiveTile image={project.image} title={project.title} />
                   <CardHeader>
                     <CardTitle className="text-lg">{project.title}</CardTitle>
                   </CardHeader>
