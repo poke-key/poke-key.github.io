@@ -8,7 +8,7 @@ const RESUME_DOWNLOAD_URL = `https://drive.google.com/uc?export=download&id=${RE
 
 export default function Resume() {
   return (
-    <div className="min-h-screen bg-background">
+    <div className="min-h-screen">
       <Sidebar />
       <div className="hidden lg:block fixed top-4 right-8 z-50">
         <ThemeToggle />

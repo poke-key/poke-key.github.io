@@ -12,7 +12,7 @@ export function Sidebar() {
   return (
     <>
     <MobileHeader />
-    <aside className="fixed left-0 top-0 z-40 h-screen w-64 bg-background border-r border-border hidden lg:block">
+    <aside className="fixed left-0 top-0 z-40 h-screen w-64 bg-background/70 backdrop-blur-md border-r border-border hidden lg:block">
       <div className="flex h-full flex-col p-6">
         <header className="mb-8">
           <div className="mb-4">

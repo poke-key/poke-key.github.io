@@ -49,7 +49,7 @@ export default function ProjectsPage() {
   ]
 
   return (
-    <div className="min-h-screen bg-background text-foreground">
+    <div className="min-h-screen text-foreground">
       <Sidebar />
       <div className="hidden lg:block fixed top-4 right-8 z-50">
         <ThemeToggle />

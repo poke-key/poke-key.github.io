@@ -119,6 +119,28 @@
   body {
     @apply bg-background text-foreground font-mono;
   }
+  /* Animated wallpaper behind every page, tinted with the theme background for readability.
+     A fixed pseudo-element is used instead of background-attachment: fixed, which iOS ignores. */
+  body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+    background:
+      linear-gradient(
+        color-mix(in oklch, var(--background) 72%, transparent),
+        color-mix(in oklch, var(--background) 72%, transparent)
+      ),
+      url("/images/platinum-wallpaper.gif") center / cover no-repeat;
+    image-rendering: pixelated;
+  }
+  /* On desktop, shift the wallpaper right so less of it is hidden behind the sidebar */
+  @media (min-width: 1024px) {
+    body::before {
+      left: 8rem;
+    }
+  }
 }
 
 /* ---- Theme toggle: circular reveal via the View Transitions API ---- */
