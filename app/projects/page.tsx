@@ -1,5 +1,5 @@
 import { Sidebar } from "@/components/sidebar"
-import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
+import { Card, CardContent, CardDescription } from "@/components/ui/card"
 import { ThemeToggle } from "@/components/theme-toggle"
 import { LiveTile } from "@/components/live-tile"
 
@@ -69,10 +69,7 @@ export default function ProjectsPage() {
               >
                 <Card className="h-full overflow-hidden">
                   <LiveTile image={project.image} title={project.title} />
-                  <CardHeader>
-                    <CardTitle className="text-lg">{project.title}</CardTitle>
-                  </CardHeader>
-                  <CardContent>
+                  <CardContent className="pt-4">
                     <CardDescription>{project.description}</CardDescription>
                   </CardContent>
                 </Card>
