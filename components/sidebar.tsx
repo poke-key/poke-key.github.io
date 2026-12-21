@@ -19,9 +19,10 @@ export function Sidebar() {
             <Image
               src="/images/profile.png"
               alt="Kunal Shrivastav"
-              width={80}
-              height={80}
-              className="h-20 w-20 rounded-full object-cover"
+              width={112}
+              height={112}
+              priority
+              className="h-28 w-28 rounded-full object-cover object-[50%_30%]"
             />
           </div>
 
@@ -44,16 +45,16 @@ export function Sidebar() {
         </header>
 
         <nav className="flex-1">
-          <ul className="space-y-2">
+          <ul className="space-y-1">
             {navItems.map((item) => (
               <li key={item.href}>
                 <Link
                   href={item.href}
                   data-tilt
-                  className={`block px-3 py-2 rounded-md text-sm font-medium transition-colors ${
+                  className={`block border-l-4 py-1.5 pl-3 text-2xl font-light tracking-tight transition-colors ${
                     isActive(pathname, item.href)
-                      ? "bg-accent text-accent-foreground"
-                      : "text-muted-foreground hover:text-foreground hover:bg-accent/50"
+                      ? "border-primary text-primary"
+                      : "border-transparent text-muted-foreground hover:text-foreground"
                   }`}
                 >
                   {item.label}
