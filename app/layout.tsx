@@ -13,7 +13,7 @@ const jetbrainsMono = JetBrains_Mono({
 
 export const metadata: Metadata = {
   title: "Kunal Shrivastav",
-  description: "Full Stack Software Engineer",
+  description: "Software Engineer",
   generator: "v0.app",
   icons: {
     icon: "/favicon.png",
