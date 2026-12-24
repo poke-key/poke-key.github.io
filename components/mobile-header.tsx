@@ -3,18 +3,11 @@
 import Link from "next/link"
 import Image from "next/image"
 import { usePathname } from "next/navigation"
-import { useEffect, useRef } from "react"
 import { ThemeToggle } from "@/components/theme-toggle"
 import { navItems, socialLinks, isActive } from "@/components/nav-data"
 
 export function MobileHeader() {
   const pathname = usePathname()
-  const navRef = useRef<HTMLElement>(null)
-
-  // Keep the current page's word in view when the row is wider than the screen
-  useEffect(() => {
-    navRef.current?.querySelector("[data-active]")?.scrollIntoView({ block: "nearest", inline: "nearest" })
-  }, [pathname])
 
   return (
     <div className="lg:hidden sticky top-0 z-40 bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60 border-b border-border">
@@ -23,10 +16,9 @@ export function MobileHeader() {
           <Image
             src="/images/profile.png"
             alt="Kunal Shrivastav"
-            width={56}
-            height={56}
-            priority
-            className="h-14 w-14 rounded-full object-cover object-[50%_30%]"
+            width={40}
+            height={40}
+            className="h-10 w-10 rounded-full object-cover"
           />
           <div>
             <h1 className="text-lg font-bold text-foreground">kunal shrivastav</h1>
@@ -49,29 +41,24 @@ export function MobileHeader() {
         <ThemeToggle />
       </div>
 
-      {/* Windows Phone pivot-style nav: one row of large light words that scrolls sideways */}
-      <nav
-        ref={navRef}
-        className="flex gap-5 overflow-x-auto whitespace-nowrap px-4 pb-3 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
-      >
-        {navItems.map((item) => {
-          const active = isActive(pathname, item.href)
-          return (
+      <div className="px-4 pb-4">
+        <nav className="flex flex-wrap gap-1">
+          {navItems.map((item) => (
             <Link
               key={item.href}
               href={item.href}
               data-tilt
-              data-active={active || undefined}
-              aria-current={active ? "page" : undefined}
-              className={`py-1 text-2xl font-light tracking-tight transition-colors ${
-                active ? "text-primary" : "text-muted-foreground hover:text-foreground"
+              className={`px-3 py-2 rounded-md text-sm font-medium transition-colors ${
+                isActive(pathname, item.href)
+                  ? "bg-accent text-accent-foreground"
+                  : "text-muted-foreground hover:text-foreground hover:bg-accent/50"
               }`}
             >
               {item.label}
             </Link>
-          )
-        })}
-      </nav>
+          ))}
+        </nav>
+      </div>
     </div>
   )
 }
