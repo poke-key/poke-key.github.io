@@ -1,7 +1,7 @@
 import { Sidebar } from "@/components/sidebar"
 import { ThemeToggle } from "@/components/theme-toggle"
 
-const RESUME_FILE_ID = "1HFu2O8MdoTeYWc4qu0afkeM2DzowC1Ss"
+const RESUME_FILE_ID = "1DYiuDthNyW7TUoenOUITl_c-y9sJXLXi"
 const RESUME_PREVIEW_URL = `https://drive.google.com/file/d/${RESUME_FILE_ID}/preview`
 const RESUME_VIEW_URL = `https://drive.google.com/file/d/${RESUME_FILE_ID}/view`
 const RESUME_DOWNLOAD_URL = `https://drive.google.com/uc?export=download&id=${RESUME_FILE_ID}`
